@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <title>StressIn&Out</title>
+  <style>
+    body {
+      margin: 0;
+    }
+
+    ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      background-color: #444444/*  */;
+      display: flex;
+      align-items: center;
+      height: 50px;
+      padding-left: 15px;
+      padding-right: 10px;
+    }
+
+    .logo-photo {
+      height: 38px;
+      width: auto;
+      margin-right: auto;
+      border-radius: 4px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+    }
+
+    ul li {
+      display: flex;
+      align-items: center;
+      height: 100%;
+    }
+
+    ul li a {
+      display: inline-flex;
+      align-items: center;
+      color: white;
+      background-color: #4a5568;
+      padding: 6px 12px;/*  */
+      margin: 0 4px;
+      text-decoration: none;
+      border: none;
+      font-family: arial;
+      font-size: 0.9rem;
+      cursor: pointer;
+      border-radius: 4px;
+      height: 32px;
+      box-sizing: border-box;
+    }
+
+    ul li a:hover {
+      background-color: #2d3748;
+    }
+
+    .cream-section {
+      font-family: arial;
+      max-width: 1600px;
+      margin: 20px auto;
+      padding: 20px 20px;
+    }
+
+    .cream-section h2 {
+      font-size: 2rem;
+      color: #3d3a2e;
+      margin-top: 0;
+      margin-bottom: 16px;
+    }
+
+    .cream-section p {
+      font-size: 1.1rem;
+      color: #5c5746;
+      line-height: 1.6;
+      margin-bottom: 0;
+    }
+  </style>
+</head>
+<body>
+
+
+
+<nav style="position: sticky; top: 0; z-index: 1000; background: white;">
+  <ul>
+    <img class="logo-photo" class="rounded-circle" src="IMG_4665.jpg" img>
+    
+    <ul class="nav-links">
+     <li><a href="http://localhost:9898/Local/StressIn&Out/Home%20Page?F3A956C7-CFB0-4D54-8FA6-6D586EC822D9">Home</a></li>
+     <li><a href="http://localhost:9898/Local/StressIn&Out/Info%20Page%20-%20Exam%20Anxiety?1B345B28-5FBF-4303-AE1D-904E6FFA0203">Advice Columns</a></li>
+     <li><a href="http://localhost:9898/Local/StressIn&Out/About%20Us?4D0E9715-4E8E-488A-96C6-CB4F65242534">About Us</a></li>
+   </ul>
+  </ul>
+</nav>
+
+
+<a href="http://localhost:9898/Local/StressIn&Out/Info%20Page%20-%20Healthy%20Habits,%20Healthy%20Life?B6FE4DF7-C3BD-4DC0-9115-28D32A65BD6C">:Previous Page:</a>
+<p>                      </p>
+<a href="http://localhost:9898/Local/StressIn&Out/Info%20Page%20-%20Exam%20Anxiety?1C6697CA-0A4E-46FB-AE86-E277324C467B">:Next Page:</a>
+
+<div class="container">
+ <div class="left-side">
+
+<div style="display: flex; align-items: center; margin-left: 10px; gap: 64px;">
+
+  <section class="cream-section">
+    <h2>What Is Peer Pressure</h2>
+    <p>Peer pressure is when you uneccasarily take extra ppressure in school for a reason that may not so important. An example of peer pressure is when one may take pressure to be apart of a certain group or when you get worse grades than your friend in a competition, Peer Pressure does indeed take up a significant portion of our mental capibilities in our daily school life. Peer pressure can lead to anxiety, sadness and even desperation. Thats why its crucial to know how to identify and act upon cases of peer pressure  </p>
+    <p>  </p>
+
+ <img class = "logo-photo" src="IMG_0005.jpg" style="width: 700px; height: 500px;" >  
+
+<div class="container">
+ <div class="left-side">
+
+<div style="display: flex; align-items: center; margin-left: 10px; gap: 64px;">
+
+  <section class="cream-section">
+    <h2>How Do You Manage Peer Pressure?</h2>
+    <p>There are various methods and strategies to manage peer pressure, Im going to share the most effective ones and share the rest below. Before acting ruthlessly on any matter, first stop and take a minute to think if the matter is really worth acting on and then make a concluded decision. In times if anxietyw and anxiousness, you should resort to a 20min meditataion or even constant deep breathing exercises to put you to sleep! The last and final technique that I suggest is just talk it out and understand,'Are They Really The Friends I Want To Make'? and then take a decision. Thanks so much for reading, I hoped this helped</p>
+    <p>  </p>
+    
+ <img class = "logo-photo" src="IMG_0006.jpg" style="width: 700px; height: 550px;" > 
+
+<div class="container">
+ <div class="left-side">
+
+<section class="cream-section">
+ <h2>Some Extra Tips</h2>
+ 
+<ol>
+  <li>Yoga: Do a compilation of streches and suryanamaskar 
+  <li>Praying: Just sit where you are and pray to god
+  <li>Sports: Sports takes your mind of other matters
+  <li>Talk To Someone: Have a conversation with a trusted relative 
+</ol>
+
+
+<div style="background: lightblue ; padding: 20px; margin-top: 40px; border-depth: 20px;">
+
+    <h2>Contact Us</h2>
+    <strong> Email Adress: Woodbury132456@gmail.com ----- </strong>
+    <strong> Phone Number : 9819820151 </strong>
+    <p>                                               </p>
+
+​
+
+<form action="/action_page.php">
+ <fieldset>
+  <label for="fname">First name:</label>
+  <input type="text" id="fname" name="fname"><br><br>
+  <label for="lname">Last name:</label>
+  <input type="text" id="lname" name="lname"><br><br>
+  <label for="email">Email:</label>
+  <input type="email" id="email" name="email"><br><br>
+  <input type="submit" value="Submit">
+ </fieldset>
+</form>
+​

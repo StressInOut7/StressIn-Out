@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <title>StressIn&Out</title>
+  <style>
+    body {
+      margin: 0;
+    }
+
+    ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      background-color: #444444/*  */;
+      display: flex;
+      align-items: center;
+      height: 50px;
+      padding-left: 15px;
+      padding-right: 10px;
+    }
+
+    .logo-photo {
+      height: 38px;
+      width: auto;
+      margin-right: auto;
+      border-radius: 4px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+    }
+
+    ul li {
+      display: flex;
+      align-items: center;
+      height: 100%;
+    }
+
+    ul li a {
+      display: inline-flex;
+      align-items: center;
+      color: white;
+      background-color: #4a5568;
+      padding: 6px 12px;/*  */
+      margin: 0 4px;
+      text-decoration: none;
+      border: none;
+      font-family: arial;
+      font-size: 0.9rem;
+      cursor: pointer;
+      border-radius: 4px;
+      height: 32px;
+      box-sizing: border-box;
+    }
+
+    ul li a:hover {
+      background-color: #2d3748;
+    }
+
+    .cream-section {
+      font-family: arial;
+      max-width: 1600px;
+      margin: 20px auto;
+      padding: 20px 20px;
+    }
+
+    .cream-section h2 {
+      font-size: 2rem;
+      color: #3d3a2e;
+      margin-top: 0;
+      margin-bottom: 16px;
+    }
+
+    .cream-section p {
+      font-size: 1.1rem;
+      color: #5c5746;
+      line-height: 1.6;
+      margin-bottom: 0;
+    }
+  </style>
+</head>
+<body>
+
+
+
+<nav style="position: sticky; top: 0; z-index: 1000; background: white;">
+  <ul>
+    <img class="logo-photo" class="rounded-circle" src="IMG_4665.jpg" img>
+    
+    <ul class="nav-links">
+     <li><a href="http://localhost:9898/Local/StressIn&Out/Home%20Page?F3A956C7-CFB0-4D54-8FA6-6D586EC822D9">Home</a></li>
+     <li><a href="http://localhost:9898/Local/StressIn&Out/Info%20Page%20-%20Exam%20Anxiety?1B345B28-5FBF-4303-AE1D-904E6FFA0203">Advice Columns</a></li>
+     <li><a href="http://localhost:9898/Local/StressIn&Out/About%20Us?4D0E9715-4E8E-488A-96C6-CB4F65242534">About Us</a></li>
+   </ul>
+  </ul>
+</nav>
+
+<a href="http://localhost:9898/Local/StressIn&Out/Info%20Page%20-%20Exam%20Anxiety?ADEB85FA-511C-4A1A-83C4-D0A7DECDD44B">:Previous Page:</a>
+<p>    </p>
+<a href="http://localhost:9898/Local/StressIn&Out/Info%20Page%20-%20Peer%20Pressure.?DFE74827-A8AC-45F6-8988-EB4E688F111E">:Next Page:</a>
+
+<div class="container">
+ <div class="left-side">
+
+<div style="display: flex; align-items: center; margin-left: 10px; gap: 64px;">
+
+  <section class="cream-section">
+    <h2>Healthy Habits, Healthier Lifestyle</h2>
+    <p>Everyday, the people you interact with, the activities you do and who you are shape you as a person. Thats why its crucial to have healthy habits. Firstly, no matter where you are in the world, a quick morning jog and a cooldown, every morning can make a significant difference. If a child, that means that your body is rapidly changing and adapting to the requiremnets that you yourself set. At a young age, you are encouraged to play sports like football or tennis to build a strong core and fitness.</p>
+    <p>  </p>
+
+ <img class = "logo-photo" src="IMG_0001.jpg" style="width: 550px; height: 500px;" > 
+
+<div class="container">
+ <div class="left-side">
+
+<div style="display: flex; align-items: center; margin-left: 10px; gap: 64px;">
+
+  <section class="cream-section">
+    <h2>The Dietary Plan</h2>
+    <p>According to your exercise output, you have to consume the necassery minerals/vitamins to match up to your extensive workouts. Your dietary plan should span of starch, carbohydrates, proteins, vitamins and lipids (in a controlled amount). Personally as a vegetarian, I like to drink a glass of orange juice every morning for Vitamin C. I eat proteins like Panner and beans and carbohydrates and starches like apples and potatoes. Thank you so much for reading, I hoped this helped</p>
+    <p>  </p>
+    
+ <img class = "logo-photo" src="IMG_0002.jpg" style="width: 550px; height: 500px;" > 
+
+<div class="container">
+ <div class="left-side">
+
+<section class="cream-section">
+ <h2>An Intial Dietary Plan</h2>
+ 
+<ol>
+  <li>Proteins: Sprouts, Beans, Paneer (Meats as well)
+  <li>Carbohydrates: Kale, Lettuce, Cauliflower, Zuchini
+  <li>Lipids: Oli, Avacodo, Nuts 
+  <li>Starch: Potatoes, Rice, Oats, Wheat Products
+  <li>Additional Vitamins: Oranges, Carrots
+</ol>
+
+
+<div style="background: lightblue ; padding: 20px; margin-top: 40px; border-depth: 20px;">
+
+    <h2>Contact Us</h2>
+    <strong> Email Adress: Woodbury132456@gmail.com ----- </strong>
+    <strong> Phone Number : 9819820151 </strong>
+    <p>                                               </p>
+
+​
+
+<form action="/action_page.php">
+ <fieldset>
+  <label for="fname">First name:</label>
+  <input type="text" id="fname" name="fname"><br><br>
+  <label for="lname">Last name:</label>
+  <input type="text" id="lname" name="lname"><br><br>
+  <label for="email">Email:</label>
+  <input type="email" id="email" name="email"><br><br>
+  <input type="submit" value="Submit">
+ </fieldset>
+</form>
+​

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <title>StressIn&Out</title>
+  <style>
+    body {
+      margin: 0;
+    }
+
+    ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      background-color: #444444/*  */;
+      display: flex;
+      align-items: center;
+      height: 50px;
+      padding-left: 15px;
+      padding-right: 10px;
+    }
+
+    .logo-photo {
+      height: 38px;
+      width: auto;
+      margin-right: auto;
+      border-radius: 4px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+    }
+
+    ul li {
+      display: flex;
+      align-items: center;
+      height: 100%;
+    }
+
+    ul li a {
+      display: inline-flex;
+      align-items: center;
+      color: white;
+      background-color: #4a5568;
+      padding: 6px 12px;/*  */
+      margin: 0 4px;
+      text-decoration: none;
+      border: none;
+      font-family: arial;
+      font-size: 0.9rem;
+      cursor: pointer;
+      border-radius: 4px;
+      height: 32px;
+      box-sizing: border-box;
+    }
+
+    ul li a:hover {
+      background-color: #2d3748;
+    }
+
+    .cream-section {
+      font-family: arial;
+      max-width: 1600px;
+      margin: 20px auto;
+      padding: 20px 20px;
+    }
+
+    .cream-section h2 {
+      font-size: 2rem;
+      color: #3d3a2e;
+      margin-top: 0;
+      margin-bottom: 16px;
+    }
+
+    .cream-section p {
+      font-size: 1.1rem;
+      color: #5c5746;
+      line-height: 1.6;
+      margin-bottom: 0;
+    }
+  </style>
+</head>
+<body>
+
+
+
+<nav style="position: sticky; top: 0; z-index: 1000; background: white;">
+  <ul>
+    <img class="logo-photo" class="rounded-circle" src="IMG_4665.jpg" img>
+    
+    <ul class="nav-links">
+     <li><a href="http://localhost:9898/Local/StressIn&Out/Home%20Page?F3A956C7-CFB0-4D54-8FA6-6D586EC822D9">Home</a></li>
+     <li><a href="http://localhost:9898/Local/StressIn&Out/Info%20Page%20-%20Exam%20Anxiety?1B345B28-5FBF-4303-AE1D-904E6FFA0203">Advice Columns</a></li>
+     <li><a href="http://localhost:9898/Local/StressIn&Out/About%20Us?4D0E9715-4E8E-488A-96C6-CB4F65242534">About Us</a></li>
+   </ul>
+  </ul>
+</nav>
+
+
+<a href="http://localhost:9898/Local/StressIn&Out/Info%20Page%20-%20Peer%20Pressure.?FCF611E9-65C4-4025-8CDE-436B8054BCB6">:Previous Page:</a>
+<p>    </p>
+<a href="http://localhost:9898/Local/StressIn&Out/Info%20Page%20-%20Healthy%20Habits,%20Healthy%20Life?D5D0EC83-2F51-4F18-A844-92E0EA8A2945">:Next Page:</a>
+
+
+
+<div class="container">
+ <div class="left-side">
+
+<div style="display: flex; align-items: center; margin-left: 10px; gap: 64px;">
+
+  <section class="cream-section">
+    <h2>What Is Exam Anxiety?</h2>
+    <p>Remember those nerve racking moments in exams when you just cant find the anwser to the problem or those times when no matter how hard you study, you can't remember anything. Instead of slogging more or just ignoring it, its more effective to just adress the issue. Fundementally, exam anxiety could be because of lack of preperation, time management or even merely 'pressure'. Together lets find the route of the problem together so you can ace your exams every time!</p>
+    <p>  </p>
+
+ <img class = "logo-photo" src="IMG_0004.jpg" style="width: 550px; height: 500px;" > 
+
+<div class="container">
+ <div class="left-side">
+
+<div style="display: flex; align-items: center; margin-left: 10px; gap: 64px;">
+
+  <section class="cream-section">
+    <h2>Problem Solving Methods</h2>
+    <p>Here are some methods to help solve you anxiety. Firstly, of all the causes of exam anxiety, the most significant one of them of them all is undoubtedly, 'lack of preperation' Most students walk into exams only partially prepared and then find the content difficult and challenging, which is why you should always have a thorough revision before every test, no matter the scale. Repetition builds routine. Another common cause of exam anxiety is pressure and time management. In some circumstances, students take pressure from parents, some cause or to get good gardes and then end up doing poorly which is why exams can only be taken on a fresh mind ready to learn and grow. Next up, time management, the few studebts which prepare well on a fresh clear mind only fail beciase of time. Time managemnt is'nt somethings you can learn, it comes with practice and smart logic. I hoped this helped, Thanks for reading </p>
+    <p>  </p>
+    
+ <img class = "logo-photo" src="IMG_0003.jpg" style="width: 550px; height: 500px;" > 
+
+<div class="container">
+ <div class="left-side">
+
+
+<div style="background: lightblue ; padding: 20px; margin-top: 40px; border-depth: 20px;">
+
+    <h2>Contact Us</h2>
+    <strong> Email Adress: Woodbury132456@gmail.com ----- </strong>
+    <strong> Phone Number : 9819820151 </strong>
+    <p>                                               </p>
+
+ <fieldset>
+  <label for="fname">First name:</label>
+  <input type="text" id="fname" name="fname"><br><br>
+  <label for="lname">Last name:</label>
+  <input type="text" id="lname" name="lname"><br><br>
+  <label for="email">Email:</label>
+  <input type="email" id="email" name="email"><br><br>
+  <input type="submit" value="Submit">
+ </fieldset>
+
+​
